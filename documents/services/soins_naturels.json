@@ -1,0 +1,23 @@
+[
+  {
+    "id": "service_soins_naturels_001",
+    "category": "services",
+    "service_type": "soins_naturels",
+    "intent": "information",
+    "title": "Soins capillaires naturels - L'Envolée des Couleurs",
+    "keywords": ["soins naturels", "poudres soignantes", "soins capillaires", "plantes", "naturel", "entretien"],
+    "content": "En plus de la coloration végétale, L'Envolée des Couleurs élabore des poudres soignantes et des soins capillaires naturels, toujours à base de plantes. Ces soins complètent parfaitement les traitements de coloration et de lissage, en apportant nutrition, hydratation et protection à la fibre capillaire. Les soins naturels sont formulés pour sublimer, protéger et renforcer vos cheveux, garantissant brillance et santé sur le long terme. Ils sont parfaits pour l'entretien quotidien et post-traitement, prolongeant les résultats de vos colorations et lissages.",
+    "important_points": [
+      "Poudres soignantes à base de plantes",
+      "Soins capillaires 100% naturels",
+      "Nutrition, hydratation et protection",
+      "Complément idéal aux colorations et lissages",
+      "Entretien quotidien et post-traitement",
+      "Prolonge les résultats des traitements"
+    ],
+    "cta_suggestion": "Découvrez notre gamme de soins naturels pour entretenir vos cheveux",
+    "priority": 7,
+    "confidence_weight": 0.85,
+    "last_update": "2025-01-15"
+  }
+]

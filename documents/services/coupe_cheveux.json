@@ -1,0 +1,22 @@
+[
+  {
+    "id": "service_coupe_cheveux_001",
+    "category": "services",
+    "service_type": "coupe_cheveux",
+    "intent": "information",
+    "title": "Coupe de cheveux au salon Nouvel'Hair",
+    "keywords": ["coupe", "coiffage", "coupe cheveux", "styling", "coiffure", "taille"],
+    "content": "Le salon Nouvel'Hair propose des services de coupe de cheveux professionnels, adaptés à votre morphologie, votre style et vos besoins. Nos coiffeuses expertes maîtrisent toutes les techniques de coupe et peuvent vous conseiller sur la coupe la plus adaptée à votre type de cheveu, votre visage et votre mode de vie. La coupe peut être combinée avec nos autres prestations (coloration végétale, lissage, soins) pour un résultat complet et harmonieux.",
+    "important_points": [
+      "Coupes professionnelles adaptées à votre morphologie",
+      "Conseils personnalisés selon votre style",
+      "Techniques de coupe maîtrisées",
+      "Peut être combinée avec coloration et lissage",
+      "Résultat complet et harmonieux"
+    ],
+    "cta_suggestion": "Prenez rendez-vous pour une coupe qui vous met en valeur",
+    "priority": 7,
+    "confidence_weight": 0.85,
+    "last_update": "2025-01-15"
+  }
+]

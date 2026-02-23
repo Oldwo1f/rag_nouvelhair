@@ -1,0 +1,143 @@
+[
+  {
+    "id": "salon_info_tarifs_generaux_001",
+    "category": "salon_info",
+    "intent": "information",
+    "title": "Tarifs des prestations du salon Nouvel'Hair",
+    "keywords": ["tarifs", "prix", "coût", "prestations", "devis", "XPF", "francs pacifiques"],
+    "content": "Les tarifs du salon Nouvel'Hair sont indiqués en Francs Pacifiques (XPF). Le shampoing est inclus dans toutes les prestations. Pour certaines prestations comme la coloration végétale, le forfait dépollution et l'enzymothérapie, un devis personnalisé est établi au salon uniquement, car les tarifs varient selon la longueur des cheveux, la quantité de produit nécessaire et la complexité du traitement. Nous vous invitons à prendre rendez-vous pour une consultation et un devis personnalisé.",
+    "important_points": [
+      "Tarifs en Francs Pacifiques (XPF)",
+      "Shampoing inclus dans toutes les prestations",
+      "Devis personnalisé pour certaines prestations (coloration végétale, dépollution, enzymothérapie)",
+      "Tarifs variables selon la longueur des cheveux",
+      "Consultation au salon pour devis précis"
+    ],
+    "cta_suggestion": "Prenez rendez-vous pour une consultation et un devis personnalisé",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_tarifs_coloration_vegetale_001",
+    "category": "salon_info",
+    "service_type": "coloration_vegetale",
+    "intent": "information",
+    "title": "Tarifs coloration végétale - À partir de 10800 XPF",
+    "question": "Quel est le prix d'une coloration végétale ?",
+    "keywords": ["tarif", "prix", "coloration végétale", "10800", "devis", "cheveux courts", "mi-longs", "longs"],
+    "content": "La coloration végétale est proposée à partir de 10800 XPF. Le tarif exact varie selon la longueur de vos cheveux (courts, mi-longs, longs) et la quantité de produit nécessaire. Un devis personnalisé est établi au salon uniquement lors d'une consultation, car chaque cas est unique. Le forfait dépollution (4 séances) est également disponible à partir de 10800 XPF pour cheveux mi-longs. Nous vous invitons à prendre rendez-vous pour une consultation et un devis précis adapté à vos besoins.",
+    "important_points": [
+      "À partir de 10800 XPF",
+      "Tarif variable selon longueur des cheveux",
+      "Devis personnalisé au salon uniquement",
+      "Forfait dépollution 4 séances : à partir de 10800 XPF (mi-longs)",
+      "Consultation nécessaire pour devis précis"
+    ],
+    "cta_suggestion": "Prenez rendez-vous pour un devis personnalisé de coloration végétale",
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_tarifs_lissage_enzymo_001",
+    "category": "salon_info",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "information",
+    "title": "Tarifs lissage enzymothérapie - À partir de 16000 XPF",
+    "question": "Quel est le prix d'un lissage enzymothérapie ?",
+    "keywords": ["tarif", "prix", "lissage enzymothérapie", "enzymothérapy", "16000", "devis", "cheveux courts"],
+    "content": "Le lissage par enzymothérapie est proposé à partir de 16000 XPF pour cheveux courts. Le tarif exact varie selon la longueur de vos cheveux, l'épaisseur et la quantité de produit nécessaire. Un devis personnalisé est établi au salon uniquement lors d'une consultation, car chaque chevelure est unique et nécessite une évaluation précise. Nous vous invitons à prendre rendez-vous pour une consultation et un devis adapté à votre type de cheveu.",
+    "important_points": [
+      "À partir de 16000 XPF (cheveux courts)",
+      "Tarif variable selon longueur, épaisseur et quantité de produit",
+      "Devis personnalisé au salon uniquement",
+      "Consultation nécessaire pour évaluation précise",
+      "Chaque chevelure est unique"
+    ],
+    "cta_suggestion": "Prenez rendez-vous pour un devis personnalisé de lissage enzymothérapie",
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_tarifs_coupes_001",
+    "category": "salon_info",
+    "service_type": "coupe_cheveux",
+    "intent": "information",
+    "title": "Tarifs des coupes - De 2650 à 6000 XPF",
+    "keywords": ["tarif", "prix", "coupe", "femme", "homme", "enfant", "transformation"],
+    "content": "Les tarifs des coupes varient selon le type de prestation : Coupe femme standard 4000 XPF, Coupe femme transformation 6000 XPF, Coupe homme classique 3250 XPF, Coupe homme dégradé américain/à blanc 4000 XPF, Coupe enfant (0 à 6 ans) 2650 XPF. Le shampoing est inclus dans toutes les coupes. Pour les coupes transformation, nous travaillons sur un changement de style complet adapté à votre morphologie et vos envies.",
+    "important_points": [
+      "Coupe femme standard : 4000 XPF",
+      "Coupe femme transformation : 6000 XPF",
+      "Coupe homme classique : 3250 XPF",
+      "Coupe homme dégradé : 4000 XPF",
+      "Coupe enfant (0-6 ans) : 2650 XPF",
+      "Shampoing inclus"
+    ],
+    "cta_suggestion": "Réservez votre coupe dès maintenant",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_tarifs_soins_001",
+    "category": "salon_info",
+    "service_type": "soins_naturels",
+    "intent": "information",
+    "title": "Tarifs soins et coiffage - De 2500 à 5100 XPF",
+    "keywords": ["tarif", "prix", "soins", "brushing", "coiffage", "shampoing"],
+    "content": "Les tarifs des soins et coiffages varient selon la prestation : Soins classique 2500 XPF, Coiffage général 2600 XPF, Brushing cheveux courts 3400 XPF, Brushing cheveux mi-longs 3900 XPF, Brushing cheveux longs 4600 XPF, Brushing cheveux très longs 5100 XPF. Le shampoing est inclus dans toutes ces prestations. Ces soins complètent parfaitement vos colorations et lissages pour un résultat optimal.",
+    "important_points": [
+      "Soins classique : 2500 XPF",
+      "Coiffage général : 2600 XPF",
+      "Brushing : de 3400 XPF (courts) à 5100 XPF (très longs)",
+      "Shampoing inclus",
+      "Complément idéal aux colorations et lissages"
+    ],
+    "cta_suggestion": "Ajoutez un soin ou un brushing à votre prestation",
+    "priority": 7,
+    "confidence_weight": 0.85,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_tarifs_speciaux_001",
+    "category": "salon_info",
+    "intent": "information",
+    "title": "Tarifs prestations spéciales - Coiffures et techniques",
+    "keywords": ["tarif", "prix", "chignon", "tresse", "mèche", "permanente", "soirée", "mariage"],
+    "content": "Le salon propose également des prestations spéciales : Chignon simple 6600 XPF, Chignon soirée/mariage 10500 XPF (1h), Tresse 2600 XPF, Permanente 8500 XPF, Technique de mèche à partir de 13600 XPF (devis salon uniquement, variable selon longueur : courts 13600 XPF, mi-longs 14300 XPF, longs 16300 XPF). Pour les techniques de mèche, un devis personnalisé est établi au salon. Le shampoing est inclus dans toutes ces prestations.",
+    "important_points": [
+      "Chignon simple : 6600 XPF",
+      "Chignon soirée/mariage : 10500 XPF (1h)",
+      "Tresse : 2600 XPF",
+      "Permanente : 8500 XPF",
+      "Technique de mèche : à partir de 13600 XPF (devis salon)",
+      "Shampoing inclus"
+    ],
+    "cta_suggestion": "Consultez-nous pour vos coiffures de soirée et techniques spéciales",
+    "priority": 7,
+    "confidence_weight": 0.85,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_tarifs_homme_001",
+    "category": "salon_info",
+    "intent": "information",
+    "title": "Tarifs prestations homme - De 3200 à 4650 XPF",
+    "keywords": ["tarif", "prix", "homme", "coloration homme", "coupe homme"],
+    "content": "Les prestations pour hommes incluent : Coloration Homme 5 minutes 3200 XPF (cheveux courts), Coloration Homme classique 4650 XPF (cheveux courts), Coupe homme classique 3250 XPF, Coupe homme dégradé américain/à blanc 4000 XPF. Le shampoing est inclus dans toutes ces prestations. Nous proposons des services adaptés aux besoins masculins avec des tarifs compétitifs.",
+    "important_points": [
+      "Coloration Homme 5 minutes : 3200 XPF",
+      "Coloration Homme classique : 4650 XPF",
+      "Coupe homme classique : 3250 XPF",
+      "Coupe homme dégradé : 4000 XPF",
+      "Shampoing inclus"
+    ],
+    "cta_suggestion": "Prenez rendez-vous pour une coupe ou coloration homme",
+    "priority": 7,
+    "confidence_weight": 0.85,
+    "last_update": "2025-01-15"
+  }
+]

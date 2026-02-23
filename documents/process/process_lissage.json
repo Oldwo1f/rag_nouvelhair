@@ -1,0 +1,44 @@
+[
+  {
+    "id": "process_lissage_etapes_001",
+    "category": "process",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "education",
+    "title": "Processus de lissage enzymothérapie - Étapes détaillées",
+    "keywords": ["processus", "étapes", "lissage enzymothérapie", "déroulement", "procédure", "technique"],
+    "content": "Le processus de lissage par enzymothérapie se déroule en plusieurs étapes pour garantir un résultat optimal. D'abord, une consultation personnalisée permet d'analyser votre type de cheveu, son état et vos attentes. Le cheveu est ensuite préparé et nettoyé. L'application du produit à base de tanin et d'enzymes se fait mèche par mèche, en veillant à une répartition uniforme. Le temps de pose est adapté selon votre type de cheveu et l'effet souhaité. Après le rinçage, un séchage et un lissage à la plaque sont effectués pour fixer le résultat. Le traitement lisse et soigne le cheveu fatigué, apportant souplesse, éclat et brillance. Le résultat dure entre 4 à 6 mois, voire plus selon l'entretien.",
+    "important_points": [
+      "Consultation personnalisée en premier",
+      "Préparation et nettoyage du cheveu",
+      "Application mèche par mèche (tanin et enzymes)",
+      "Temps de pose adapté au type de cheveu",
+      "Séchage et lissage à la plaque pour fixation",
+      "Résultat : 4 à 6 mois, voire plus selon entretien"
+    ],
+    "cta_suggestion": "Réservez votre lissage enzymothérapie et découvrez le processus en détail",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "process_lissage_apres_001",
+    "category": "process",
+    "service_type": "entretien",
+    "intent": "education",
+    "title": "Entretien après lissage enzymothérapie - Conseils post-traitement",
+    "keywords": ["entretien", "après", "post-traitement", "soins", "conseils", "shampoings"],
+    "content": "L'entretien après un lissage enzymothérapie est essentiel pour prolonger la durée du résultat. Évitez l'exposition excessive à l'humidité dans les 48 premières heures après le traitement. Utilisez des shampoings et après-shampoings sans sulfates (comme ceux de la gamme Belma KosmetiK) pour préserver le résultat. Lavez vos cheveux avec modération (2-3 fois par semaine maximum). Utilisez des soins réparateurs à base de kératine, protéines ou collagène pour maintenir la santé de vos cheveux. Évitez les produits agressifs qui pourraient altérer le résultat. Avec un bon entretien, votre lissage durera 4 à 6 mois, voire plus. Les cheveux restent lisses, souples et brillants pendant toute la durée du traitement.",
+    "important_points": [
+      "Éviter humidité excessive les 48 premières heures",
+      "Shampoings et après-shampoings sans sulfates",
+      "Lavage modéré (2-3 fois par semaine)",
+      "Soins réparateurs (kératine, protéines, collagène)",
+      "Éviter produits agressifs",
+      "Durée : 4 à 6 mois, voire plus avec bon entretien"
+    ],
+    "cta_suggestion": "Découvrez notre gamme de produits d'entretien Belma KosmetiK",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

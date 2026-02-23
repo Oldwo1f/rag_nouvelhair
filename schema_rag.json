@@ -1,0 +1,150 @@
+{
+  "version": "1.0.0",
+  "description": "Schéma officiel RAG pour les documents du salon Nouvel'Hair",
+  "schema": {
+    "id": {
+      "type": "string",
+      "required": true,
+      "description": "Identifiant unique du document (ex: 'doc_coloration_001', 'faq_lissage_003')",
+      "pattern": "^[a-z0-9_]+$",
+      "example": "doc_coloration_vegetale_001"
+    },
+    "category": {
+      "type": "string",
+      "required": true,
+      "description": "Catégorie principale du document",
+      "enum": ["salon_info", "brand_info", "services", "faq", "objections", "produits", "process", "conseils"],
+      "example": "services"
+    },
+    "service_type": {
+      "type": "string",
+      "required": false,
+      "description": "Sous-type de service si applicable (uniquement pour category='services' ou 'process')",
+      "enum": ["coloration_vegetale", "lissage_enzymotherapie", "lissage_brasilien", "soins_naturels", "coupe_cheveux", "detox_cheveu", "preparation", "entretien"],
+      "example": "coloration_vegetale"
+    },
+    "intent": {
+      "type": "string",
+      "required": true,
+      "description": "Intention principale du document",
+      "enum": ["information", "reassurance", "conversion", "objection_handling", "education", "diagnostic"],
+      "example": "information"
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "Titre descriptif et accrocheur du document",
+      "minLength": 10,
+      "maxLength": 200,
+      "example": "Coloration végétale 100% naturelle - L'Envolée des Couleurs"
+    },
+    "question": {
+      "type": "string",
+      "required": false,
+      "description": "Question associée au document (particulièrement pour FAQ)",
+      "maxLength": 300,
+      "example": "Combien de temps dure une coloration végétale ?"
+    },
+    "keywords": {
+      "type": "array",
+      "required": true,
+      "description": "Mots-clés pour améliorer la recherche sémantique",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 20,
+      "example": ["coloration végétale", "100% naturel", "cheveux blancs", "L'Envolée des Couleurs", "Tahiti"]
+    },
+    "content": {
+      "type": "string",
+      "required": true,
+      "description": "Contenu principal du document, texte complet et détaillé",
+      "minLength": 100,
+      "example": "La coloration végétale L'Envolée des Couleurs est une technique 100% naturelle..."
+    },
+    "important_points": {
+      "type": "array",
+      "required": true,
+      "description": "Points clés à retenir, présentés sous forme de liste",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2,
+      "maxItems": 10,
+      "example": [
+        "Durée de la coloration : 1h45 pour reflets, 2h45 pour couverture cheveux blancs",
+        "Résultat final visible après quelques heures à 2 jours",
+        "Impossible d'éclaircir le cheveu après application"
+      ]
+    },
+    "cta_suggestion": {
+      "type": "string",
+      "required": false,
+      "description": "Suggestion d'appel à l'action pour encourager la conversion",
+      "maxLength": 200,
+      "example": "Prenez rendez-vous dès maintenant pour une consultation personnalisée"
+    },
+    "priority": {
+      "type": "integer",
+      "required": true,
+      "description": "Priorité du document pour la recherche (1 = faible, 10 = très élevée)",
+      "minimum": 1,
+      "maximum": 10,
+      "default": 5,
+      "example": 8
+    },
+    "confidence_weight": {
+      "type": "number",
+      "required": true,
+      "description": "Poids de confiance pour la pertinence du document (0.0 = faible, 1.0 = très élevée)",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "default": 0.8,
+      "example": 0.9
+    },
+    "last_update": {
+      "type": "string",
+      "required": true,
+      "description": "Date de dernière mise à jour au format ISO 8601 (YYYY-MM-DD)",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "example": "2025-01-15"
+    }
+  },
+  "examples": {
+    "service_document": {
+      "id": "doc_coloration_vegetale_001",
+      "category": "services",
+      "service_type": "coloration_vegetale",
+      "intent": "information",
+      "title": "Coloration végétale 100% naturelle - L'Envolée des Couleurs",
+      "keywords": ["coloration végétale", "100% naturel", "cheveux blancs", "L'Envolée des Couleurs", "Tahiti", "plantes tinctoriales"],
+      "content": "La coloration végétale L'Envolée des Couleurs est une technique 100% naturelle utilisant exclusivement des plantes tinctoriales...",
+      "important_points": [
+        "Durée : 1h45 pour reflets, 2h45 pour couverture cheveux blancs",
+        "Résultat final visible après quelques heures à 2 jours"
+      ],
+      "cta_suggestion": "Prenez rendez-vous pour une consultation personnalisée",
+      "priority": 9,
+      "confidence_weight": 0.95,
+      "last_update": "2025-01-15"
+    },
+    "faq_document": {
+      "id": "faq_coloration_duree_001",
+      "category": "faq",
+      "service_type": "coloration_vegetale",
+      "intent": "information",
+      "title": "Combien de temps dure une coloration végétale ?",
+      "question": "Combien de temps dure une coloration végétale ?",
+      "keywords": ["durée", "coloration végétale", "temps", "rendez-vous"],
+      "content": "La durée d'une coloration végétale dépend du type de résultat souhaité...",
+      "important_points": [
+        "Reflets : 1h45",
+        "Couverture cheveux blancs : 2h45"
+      ],
+      "priority": 8,
+      "confidence_weight": 0.9,
+      "last_update": "2025-01-15"
+    }
+  }
+}

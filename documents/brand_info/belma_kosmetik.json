@@ -1,0 +1,40 @@
+[
+  {
+    "id": "brand_info_belma_presentation_001",
+    "category": "brand_info",
+    "intent": "information",
+    "title": "Belma KosmetiK - Soins capillaires sans formol",
+    "keywords": ["Belma KosmetiK", "sans formol", "lissage", "soins", "international", "exclusivité Tahiti"],
+    "content": "Belma KosmetiK est une marque internationale spécialisée dans les soins capillaires sans formol (ou à très faible teneur en formol selon les produits). Le salon Nouvel'Hair détient l'exclusivité de cette marque à Tahiti. La gamme comprend des soins de lissage (Brésilien, Japonais, Coréen), des soins réparateurs à la kératine, protéines et collagène, ainsi que des shampoings et après-shampoings sans sulfates. La philosophie de la marque repose sur des produits moins agressifs que les lissages traditionnels au formol, avec une prétention à protéger la fibre capillaire tout en offrant des résultats durables.",
+    "important_points": [
+      "Marque internationale spécialisée sans formol",
+      "Exclusivité Nouvel'Hair à Tahiti",
+      "Gamme complète : lissages, soins réparateurs, shampoings",
+      "Produits moins agressifs que les lissages traditionnels",
+      "Protection de la fibre capillaire"
+    ],
+    "cta_suggestion": "Découvrez nos traitements Belma KosmetiK lors d'une consultation",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "brand_info_belma_gamme_001",
+    "category": "brand_info",
+    "intent": "information",
+    "title": "Gamme de produits Belma KosmetiK disponible",
+    "keywords": ["gamme", "produits", "lissage brésilien", "lissage japonais", "lissage coréen", "soins réparateurs", "shampoings"],
+    "content": "La gamme Belma KosmetiK disponible au salon Nouvel'Hair comprend plusieurs catégories de produits. Les soins de lissage incluent le lissage brésilien, japonais et coréen, chacun adapté à différents types de cheveux et besoins. Les soins réparateurs sont formulés à base de kératine, protéines ou collagène pour restaurer et renforcer la fibre capillaire. La gamme de shampoings et après-shampoings sans sulfates complète les traitements pour un entretien optimal. Tous les produits sont conçus pour être moins agressifs que les lissages traditionnels tout en offrant des résultats durables.",
+    "important_points": [
+      "Soins de lissage : Brésilien, Japonais, Coréen",
+      "Soins réparateurs : kératine, protéines, collagène",
+      "Shampoings et après-shampoings sans sulfates",
+      "Adaptés à différents types de cheveux",
+      "Résultats durables et protecteurs"
+    ],
+    "cta_suggestion": "Consultez notre experte pour choisir le produit adapté à vos cheveux",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

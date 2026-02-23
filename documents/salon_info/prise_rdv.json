@@ -1,0 +1,38 @@
+[
+  {
+    "id": "salon_info_prise_rdv_001",
+    "category": "salon_info",
+    "intent": "conversion",
+    "title": "Comment prendre rendez-vous au salon Nouvel'Hair",
+    "keywords": ["rendez-vous", "réservation", "prise RDV", "appointment", "booking", "disponibilité"],
+    "content": "Pour prendre rendez-vous au salon Nouvel'Hair, vous pouvez nous contacter pendant nos heures d'ouverture (mardi et vendredi 8h-18h, jeudi 8h-19h, samedi 8h-16h). Nous proposons des consultations personnalisées pour déterminer le traitement adapté à vos besoins. Lors de la prise de rendez-vous, précisez le type de prestation souhaitée (coloration végétale, lissage enzymothérapie, coupe, soins) pour que nous puissions vous proposer le créneau le plus adapté.",
+    "important_points": [
+      "Contactez-nous pendant les heures d'ouverture",
+      "Précisez le type de prestation souhaitée",
+      "Consultation personnalisée incluse",
+      "Créneaux adaptés selon la prestation"
+    ],
+    "cta_suggestion": "Appelez-nous dès maintenant pour réserver votre créneau",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_consultation_001",
+    "category": "salon_info",
+    "intent": "information",
+    "title": "Consultation personnalisée au salon Nouvel'Hair",
+    "keywords": ["consultation", "personnalisée", "diagnostic", "analyse", "conseil", "expertise"],
+    "content": "Au salon Nouvel'Hair, chaque client bénéficie d'une consultation personnalisée avant tout traitement. Notre experte analyse votre type de cheveu, votre carnation, vos attentes et vos besoins spécifiques pour vous proposer la solution la plus adaptée. Cette consultation permet de déterminer la couleur idéale pour votre teint, le traitement de lissage le plus approprié, ou les soins nécessaires pour la santé de vos cheveux.",
+    "important_points": [
+      "Consultation incluse avant chaque traitement",
+      "Analyse personnalisée du type de cheveu et de la carnation",
+      "Recommandations adaptées à vos besoins",
+      "Expertise professionnelle garantie"
+    ],
+    "cta_suggestion": "Réservez votre consultation personnalisée dès aujourd'hui",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

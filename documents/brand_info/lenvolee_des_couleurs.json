@@ -1,0 +1,60 @@
+[
+  {
+    "id": "brand_info_lenvolee_presentation_001",
+    "category": "brand_info",
+    "intent": "information",
+    "title": "L'Envolée des Couleurs - Coloration 100% végétale française",
+    "keywords": ["L'Envolée des Couleurs", "coloration végétale", "100% naturel", "marque française", "Nice", "plantes tinctoriales", "éco-responsable"],
+    "content": "L'Envolée des Couleurs est une marque française spécialisée dans la coloration capillaire 100% végétale. Toutes les nuances sont assemblées dans leur laboratoire à Nice. La marque se distingue par un engagement fort en faveur du respect de l'humain, de l'environnement, des animaux et de la santé du cheveu. Les produits sont élaborés uniquement à partir de plantes tinctoriales et médicinales, sans aucun composant chimique (pas de PPD, paraben, résorcinol). La marque propose 17 nuances et 3 bases, permettant d'obtenir des effets variés : mèches, transparences, contrastes, couvrance totale, luminosité.",
+    "important_points": [
+      "Marque française, laboratoire à Nice",
+      "100% végétal, sans PPD, paraben, résorcinol",
+      "17 nuances et 3 bases disponibles",
+      "Respect de l'humain, environnement, animaux et santé du cheveu",
+      "Effets variés : mèches, transparences, contrastes, couvrance totale"
+    ],
+    "cta_suggestion": "Découvrez notre gamme de colorations végétales lors d'une consultation",
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "brand_info_lenvolee_valeurs_001",
+    "category": "brand_info",
+    "intent": "education",
+    "title": "Valeurs et engagement de L'Envolée des Couleurs",
+    "keywords": ["valeurs", "engagement", "éthique", "environnement", "bien-être", "respect", "durable"],
+    "content": "L'Envolée des Couleurs s'engage pour un monde plus respectueux. La marque privilégie le respect de l'humain à travers des produits sûrs et efficaces, le respect de l'environnement avec des formulations 100% végétales et biodégradables, le respect des animaux avec des produits cruelty-free, et le respect de la santé du cheveu avec des formules qui subliment, colorent et protègent la fibre capillaire. Chaque produit garantit brillance, reflets naturels et couverture totale des cheveux blancs, tout en préservant la santé de vos cheveux.",
+    "important_points": [
+      "Respect de l'humain : produits sûrs et efficaces",
+      "Respect de l'environnement : 100% végétal et biodégradable",
+      "Respect des animaux : produits cruelty-free",
+      "Respect de la santé du cheveu : formules protectrices",
+      "Brillance, reflets naturels et couverture garantis"
+    ],
+    "cta_suggestion": "Rejoignez notre démarche éco-responsable avec nos colorations végétales",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "brand_info_lenvolee_detox_001",
+    "category": "brand_info",
+    "service_type": "detox_cheveu",
+    "intent": "information",
+    "title": "Procédé de détoxification du cheveu - L'Envolée des Couleurs",
+    "keywords": ["détoxification", "dépollution", "détox", "résidus chimiques", "préparation", "cure"],
+    "content": "L'Envolée des Couleurs propose un procédé de dépollution du cheveu pour éliminer les résidus chimiques avant d'appliquer la coloration végétale. Ce traitement est particulièrement recommandé pour les cheveux ayant subi des colorations chimiques précédentes. La détoxification permet de préparer le cheveu à recevoir la coloration végétale dans les meilleures conditions, garantissant un résultat optimal et une meilleure tenue de la couleur. Ce procédé fait partie de notre approche globale de soin et de respect de la fibre capillaire.",
+    "important_points": [
+      "Élimine les résidus chimiques des colorations précédentes",
+      "Prépare le cheveu pour la coloration végétale",
+      "Garantit un résultat optimal",
+      "Améliore la tenue de la couleur",
+      "Recommandé avant toute première coloration végétale"
+    ],
+    "cta_suggestion": "Planifiez une séance de détoxification avant votre coloration végétale",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

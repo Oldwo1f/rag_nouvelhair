@@ -1,0 +1,44 @@
+[
+  {
+    "id": "conseil_entretien_coloration_001",
+    "category": "conseils",
+    "service_type": "entretien",
+    "intent": "education",
+    "title": "Entretien après coloration végétale - Conseils pour prolonger la tenue",
+    "keywords": ["entretien", "coloration végétale", "après", "tenue", "durée", "soins", "conseils"],
+    "content": "Pour prolonger la durée de votre coloration végétale (4 à 6 mois), un bon entretien est essentiel. Utilisez des shampoings et après-shampoings naturels, de préférence sans sulfates, pour préserver la couleur. Lavez vos cheveux avec modération (2-3 fois par semaine maximum) et utilisez de l'eau tiède plutôt que chaude. Les soins naturels L'Envolée des Couleurs (poudres soignantes) complètent parfaitement votre routine. Évitez l'exposition excessive au soleil sans protection. Avec un bon entretien et des produits adaptés, votre coloration gardera son éclat et sa profondeur pendant toute sa durée.",
+    "important_points": [
+      "Shampoings et après-shampoings naturels sans sulfates",
+      "Lavage modéré (2-3 fois par semaine)",
+      "Eau tiède plutôt que chaude",
+      "Soins naturels L'Envolée des Couleurs recommandés",
+      "Protection contre le soleil",
+      "Durée : 4 à 6 mois avec bon entretien"
+    ],
+    "cta_suggestion": "Découvrez notre gamme de soins naturels pour entretenir votre coloration",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "conseil_entretien_general_001",
+    "category": "conseils",
+    "intent": "education",
+    "title": "Conseils généraux d'entretien capillaire - Prendre soin de ses cheveux",
+    "keywords": ["entretien", "soins", "cheveux", "santé", "routine", "conseils généraux"],
+    "content": "Pour maintenir la santé et la beauté de vos cheveux, adoptez une routine d'entretien adaptée. Utilisez des produits naturels et doux, évitez les shampoings agressifs avec sulfates. Lavez vos cheveux avec modération et utilisez des soins réparateurs régulièrement. Protégez vos cheveux du soleil et de la chaleur excessive. Une alimentation équilibrée et une bonne hydratation contribuent également à la santé de vos cheveux. Les soins naturels L'Envolée des Couleurs et Belma KosmetiK sont spécialement formulés pour prendre soin de vos cheveux tout en préservant vos traitements (coloration, lissage).",
+    "important_points": [
+      "Produits naturels et doux recommandés",
+      "Éviter shampoings agressifs avec sulfates",
+      "Lavage modéré",
+      "Soins réparateurs réguliers",
+      "Protection soleil et chaleur",
+      "Alimentation équilibrée et hydratation",
+      "Produits adaptés aux traitements (coloration, lissage)"
+    ],
+    "cta_suggestion": "Adoptez une routine d'entretien naturelle avec nos produits",
+    "priority": 7,
+    "confidence_weight": 0.85,
+    "last_update": "2025-01-15"
+  }
+]

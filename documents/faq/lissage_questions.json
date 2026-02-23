@@ -1,0 +1,106 @@
+[
+  {
+    "id": "faq_lissage_duree_001",
+    "category": "faq",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "information",
+    "title": "Combien de temps dure le résultat d'un lissage enzymothérapie ?",
+    "question": "Combien de temps dure le résultat d'un lissage enzymothérapie ?",
+    "keywords": ["durée", "tenue", "lissage enzymothérapie", "longévité", "entretien"],
+    "content": "Le lissage par enzymothérapie dure entre 4 à 6 mois, voire plus, en fonction de l'entretien que vous apporterez à votre chevelure. La durée dépend de plusieurs facteurs : votre type de cheveu, la fréquence des shampoings, l'utilisation de produits adaptés (sans sulfates), et l'exposition à l'humidité. Avec un bon entretien et des soins appropriés, vous pouvez prolonger la durée du lissage. Les cheveux restent lisses, souples et brillants pendant toute la durée du traitement.",
+    "important_points": [
+      "Durée : 4 à 6 mois, voire plus",
+      "Dépend de l'entretien et du type de cheveu",
+      "Produits sans sulfates recommandés",
+      "Soins appropriés prolongent la durée",
+      "Exposition à l'humidité peut affecter la tenue"
+    ],
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_lissage_formol_001",
+    "category": "faq",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "reassurance",
+    "title": "Le lissage enzymothérapie contient-il du formol ?",
+    "question": "Le lissage enzymothérapie contient-il du formol ?",
+    "keywords": ["formol", "sans formol", "sécurité", "santé", "toxique"],
+    "content": "Non, le lissage par enzymothérapie ne contient pas de formol, ni d'acide glyoxylique ou de dérivés. C'est une technique 100% naturelle à base de tanin, enrichie en enzymes naturelles extraites des fruits et gaines. La composition est obtenue à partir de la macération de la peau du raisin, du chêne et du châtaignier, qui ont des propriétés anti-inflammatoires et cicatrisantes. Cette méthode est beaucoup plus sûre que les lissages traditionnels au formol, car elle ne modifie pas la structure interne du cheveu et ne peut pas provoquer d'effets nuisibles indésirables aux cheveux ou au cuir chevelu.",
+    "important_points": [
+      "Sans formol, ni acide glyoxylique ou dérivés",
+      "100% naturel à base de tanin et enzymes",
+      "Composition : raisin, chêne, châtaignier",
+      "Propriétés anti-inflammatoires et cicatrisantes",
+      "Beaucoup plus sûr que les lissages traditionnels",
+      "Aucun effet nuisible sur les cheveux ou le cuir chevelu"
+    ],
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_lissage_types_cheveux_001",
+    "category": "faq",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "information",
+    "title": "Le lissage enzymothérapie convient-il à mon type de cheveu ?",
+    "question": "Le lissage enzymothérapie convient-il à mon type de cheveu ?",
+    "keywords": ["types de cheveux", "frisés", "crépus", "ondulés", "adapté", "compatible"],
+    "content": "Oui, le lissage par enzymothérapie convient à tous types de cheveux, quelque soit votre profil ethno-capillaire (Caucasien, Asiatique, Africain). Cette technique est efficace pour les cheveux frisés, ondulés, secs, raides, épais, crépus, poreux ou rebelles. Les cheveux indisciplinés ne feront plus la loi après ce traitement. La méthode utilise des particules naturelles qui lissent et soignent le cheveu fatigué, apportant souplesse, éclat et brillance sans altérer la texture naturelle. C'est une solution universelle et adaptative pour tous ceux qui souhaitent dompter leurs cheveux rebelles.",
+    "important_points": [
+      "Convient à tous types de cheveux",
+      "Tous profils ethno-capillaires (Caucasien, Asiatique, Africain)",
+      "Efficace pour : frisés, ondulés, secs, raides, épais, crépus, poreux, rebelles",
+      "Dompte les cheveux indisciplinés",
+      "Préserve la texture naturelle",
+      "Solution universelle"
+    ],
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_lissage_entretien_001",
+    "category": "faq",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "education",
+    "title": "Comment entretenir ses cheveux après un lissage enzymothérapie ?",
+    "question": "Comment entretenir ses cheveux après un lissage enzymothérapie ?",
+    "keywords": ["entretien", "après", "soins", "shampoings", "produits", "conseils"],
+    "content": "Pour entretenir vos cheveux après un lissage enzymothérapie, utilisez des shampoings et après-shampoings sans sulfates, comme ceux de la gamme Belma KosmetiK. Évitez les produits agressifs qui pourraient altérer le résultat. Lavez vos cheveux avec modération (2-3 fois par semaine maximum) et utilisez des soins réparateurs à base de kératine, protéines ou collagène pour maintenir la santé de vos cheveux. Évitez l'exposition excessive à l'humidité dans les 48 premières heures après le traitement. Avec un bon entretien, votre lissage durera 4 à 6 mois, voire plus.",
+    "important_points": [
+      "Shampoings et après-shampoings sans sulfates",
+      "Éviter les produits agressifs",
+      "Lavage modéré (2-3 fois par semaine)",
+      "Soins réparateurs (kératine, protéines, collagène)",
+      "Éviter l'humidité excessive les 48 premières heures",
+      "Entretien approprié prolonge la durée"
+    ],
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_lissage_difference_brasilien_001",
+    "category": "faq",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "education",
+    "title": "Quelle est la différence entre le lissage enzymothérapie et le lissage brésilien ?",
+    "question": "Quelle est la différence entre le lissage enzymothérapie et le lissage brésilien ?",
+    "keywords": ["différence", "lissage brésilien", "comparaison", "avantages", "technique"],
+    "content": "Le lissage par enzymothérapie se distingue du lissage brésilien traditionnel par plusieurs aspects importants. Contrairement au lissage brésilien qui modifie la structure interne du cheveu, l'enzymothérapie ne modifie pas cette structure. Elle utilise des tanins naturels (raisin, chêne, châtaignier) et des enzymes, sans formol ni acide glyoxylique, alors que le lissage brésilien peut contenir ces substances. L'enzymothérapie renforce les cheveux sans altérer leur texture, apportant souplesse, éclat et brillance de manière plus naturelle et moins agressive. C'est une méthode plus sûre et plus respectueuse de la santé du cheveu.",
+    "important_points": [
+      "Enzymothérapie : ne modifie pas la structure interne",
+      "Lissage brésilien : peut modifier la structure",
+      "Enzymothérapie : sans formol, 100% naturel",
+      "Enzymothérapie : renforce sans altérer la texture",
+      "Enzymothérapie : plus sûre et respectueuse",
+      "Résultats similaires mais méthode plus douce"
+    ],
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

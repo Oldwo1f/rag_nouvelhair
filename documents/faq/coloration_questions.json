@@ -1,0 +1,121 @@
+[
+  {
+    "id": "faq_coloration_duree_001",
+    "category": "faq",
+    "service_type": "coloration_vegetale",
+    "intent": "information",
+    "title": "Combien de temps dure une coloration végétale ?",
+    "question": "Combien de temps dure une coloration végétale ?",
+    "keywords": ["durée", "temps", "coloration végétale", "rendez-vous", "prestation"],
+    "content": "La durée d'une coloration végétale dépend du type de résultat souhaité. Pour des reflets (blond, cuivré, acajou), la prestation dure environ 1h45. Pour une couverture complète des cheveux blancs, comptez 2h45. Le résultat final est visible après quelques heures à 2 jours, selon l'oxydation naturelle des plantes tinctoriales. Il est important de prévoir ce temps d'oxydation dans vos attentes.",
+    "important_points": [
+      "Reflets : 1h45",
+      "Couverture cheveux blancs : 2h45",
+      "Résultat final visible après quelques heures à 2 jours",
+      "Temps d'oxydation naturel nécessaire"
+    ],
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_coloration_duree_resultat_001",
+    "category": "faq",
+    "service_type": "coloration_vegetale",
+    "intent": "information",
+    "title": "Combien de temps dure le résultat d'une coloration végétale ?",
+    "question": "Combien de temps dure le résultat d'une coloration végétale ?",
+    "keywords": ["durée résultat", "tenue", "longévité", "entretien", "refonte"],
+    "content": "Le résultat d'une coloration végétale dure généralement entre 4 à 6 mois, voire plus selon l'entretien que vous apporterez à vos cheveux. La tenue dépend de plusieurs facteurs : votre type de cheveu, la fréquence des shampoings, l'utilisation de produits adaptés (sans sulfates), et l'exposition au soleil. Avec un bon entretien et des soins naturels appropriés, vous pouvez prolonger la durée de votre coloration.",
+    "important_points": [
+      "Durée : 4 à 6 mois, voire plus",
+      "Dépend de l'entretien et du type de cheveu",
+      "Produits sans sulfates recommandés",
+      "Soins naturels prolongent la tenue",
+      "Exposition au soleil peut accélérer la décoloration"
+    ],
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_coloration_eclaircir_001",
+    "category": "faq",
+    "service_type": "coloration_vegetale",
+    "intent": "objection_handling",
+    "title": "Peut-on éclaircir les cheveux avec une coloration végétale ?",
+    "question": "Peut-on éclaircir les cheveux avec une coloration végétale ?",
+    "keywords": ["éclaircir", "décoloration", "blond", "limitation", "impossible"],
+    "content": "Non, il est impossible d'éclaircir le cheveu avec une coloration végétale. La coloration végétale fonctionne en gainant la surface du cheveu avec des pigments naturels, mais elle ne peut pas décolorer ou éclaircir la couleur naturelle. Si vous souhaitez une couleur plus claire que votre couleur naturelle, la coloration végétale ne sera pas adaptée. Cependant, elle est parfaite pour couvrir les cheveux blancs, assombrir, ou ajouter des reflets et de la profondeur à votre couleur naturelle.",
+    "important_points": [
+      "Impossible d'éclaircir avec la coloration végétale",
+      "Fonctionne en gainant, pas en décolorant",
+      "Parfaite pour couvrir cheveux blancs",
+      "Idéale pour assombrir ou ajouter des reflets",
+      "Limitation importante à connaître"
+    ],
+    "priority": 9,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_coloration_cheveux_blancs_001",
+    "category": "faq",
+    "service_type": "coloration_vegetale",
+    "intent": "information",
+    "title": "La coloration végétale couvre-t-elle bien les cheveux blancs ?",
+    "question": "La coloration végétale couvre-t-elle bien les cheveux blancs ?",
+    "keywords": ["cheveux blancs", "couverture", "gris", "canitie", "100%"],
+    "content": "Oui, la coloration végétale L'Envolée des Couleurs offre une couverture totale des cheveux blancs. C'est même l'un de ses atouts majeurs. Les cheveux blancs offrent le meilleur résultat possible avec une coloration végétale, car ils absorbent parfaitement les pigments naturels. La couverture est complète et durable, avec un résultat naturel et des reflets magnifiques. La prestation pour couvrir les cheveux blancs dure 2h45 et garantit un résultat optimal.",
+    "important_points": [
+      "Couverture totale des cheveux blancs garantie",
+      "Cheveux blancs = meilleur résultat possible",
+      "Absorption parfaite des pigments naturels",
+      "Résultat naturel et durable",
+      "Prestation : 2h45"
+    ],
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_coloration_preparation_001",
+    "category": "faq",
+    "service_type": "coloration_vegetale",
+    "intent": "education",
+    "title": "Comment préparer ses cheveux avant une coloration végétale ?",
+    "question": "Comment préparer ses cheveux avant une coloration végétale ?",
+    "keywords": ["préparation", "avant", "cure argile", "détox", "conseil"],
+    "content": "Pour préparer vos cheveux avant une coloration végétale, nous recommandons une cure d'argile quelques semaines avant le traitement. Cette préparation permet de nettoyer en profondeur le cuir chevelu et les cheveux, éliminant les résidus de produits chimiques si vous avez eu des colorations précédentes. Si vous avez déjà coloré vos cheveux avec des produits chimiques, un procédé de détoxification peut être nécessaire pour éliminer les résidus avant d'appliquer la coloration végétale. Évitez également les shampoings agressifs et privilégiez des produits naturels dans les semaines précédant votre rendez-vous.",
+    "important_points": [
+      "Cure d'argile recommandée quelques semaines avant",
+      "Nettoyage en profondeur du cuir chevelu",
+      "Détoxification si colorations chimiques précédentes",
+      "Éviter les shampoings agressifs",
+      "Privilégier les produits naturels"
+    ],
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "faq_coloration_teintes_froides_001",
+    "category": "faq",
+    "service_type": "coloration_vegetale",
+    "intent": "objection_handling",
+    "title": "Peut-on obtenir des teintes froides (violet, rose, rouge) en coloration végétale ?",
+    "question": "Peut-on obtenir des teintes froides (violet, rose, rouge) en coloration végétale ?",
+    "keywords": ["teintes froides", "violet", "rose", "rouge", "impossible", "limitation"],
+    "content": "Non, les teintes froides ou vives comme le violet, le rose ou le rouge ne sont pas possibles en coloration 100% végétale. La coloration végétale utilise uniquement des plantes tinctoriales naturelles qui produisent des teintes chaudes et naturelles : blond, châtain, cuivré, acajou, ambré, roux, marron, brun, noir. Si vous recherchez des teintes froides ou vives, la coloration végétale ne sera pas adaptée à vos attentes. Cependant, nous pouvons vous proposer des reflets et des nuances subtiles qui apportent de la profondeur et de la luminosité à votre couleur naturelle.",
+    "important_points": [
+      "Teintes froides (violet, rose, rouge) impossibles",
+      "Uniquement teintes chaudes et naturelles",
+      "Palette : blond, châtain, cuivré, acajou, ambré, roux, marron, brun, noir",
+      "Reflets et nuances subtiles possibles",
+      "Limitation importante à connaître"
+    ],
+    "priority": 8,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "service_lissage_enzymotherapie_001",
+    "category": "services",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "information",
+    "title": "Lissage par enzymothérapie - Technique innovante et naturelle",
+    "keywords": ["lissage enzymothérapie", "sans formol", "tanin", "enzymes", "naturel", "Belma KosmetiK", "technique innovante"],
+    "content": "Le lissage par enzymothérapie est une technique innovante et naturelle à base de tanin, sans formol, ni acide glyoxylique ou dérivés. Cette méthode ne modifie pas la structure interne du cheveu, contrairement au lissage brésilien traditionnel. Le produit est enrichi en enzymes, catalyseurs naturels extraits des fruits et gaines, qui renforcent les cheveux sans altérer la texture. La composition est obtenue à partir de la macération de la peau du raisin, du chêne et du châtaignier, qui ont des propriétés anti-inflammatoires et cicatrisantes. Cette technique convient à tous types de cheveux, quelque soit le profil ethno-capillaire (Caucasien, Asiatique, Africain). Frisés, ondulés, secs, raides, épais, crépus, poreux ou rebelles, tous les cheveux peuvent bénéficier de ce traitement.",
+    "important_points": [
+      "Sans formol, ni acide glyoxylique ou dérivés",
+      "Ne modifie pas la structure interne du cheveu",
+      "Enzymes naturelles extraites des fruits et gaines",
+      "Composition : tanin de raisin, chêne, châtaignier",
+      "Propriétés anti-inflammatoires et cicatrisantes",
+      "Adapté à tous types de cheveux (Caucasien, Asiatique, Africain)",
+      "Durée : 4 à 6 mois, voire plus selon l'entretien"
+    ],
+    "cta_suggestion": "Découvrez le lissage enzymothérapie lors d'une consultation personnalisée",
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "service_lissage_benefices_001",
+    "category": "services",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "reassurance",
+    "title": "Bénéfices du lissage par enzymothérapie",
+    "keywords": ["bénéfices", "gain de temps", "souplesse", "éclat", "brillance", "look naturel", "coiffage"],
+    "content": "Le lissage par enzymothérapie apporte de nombreux bénéfices pour vos cheveux et votre quotidien. Cette technique ingénieuse lisse et soigne le cheveu fatigué, apportant souplesse, éclat et brillance aux crinières ternes sans graisser les racines. Les bénéfices principaux incluent : un gain de temps de coiffage considérable, les épis et mèches rebelles sont domptés, et vous obtenez un look naturel et éclatant au quotidien. Le traitement dure entre 4 à 6 mois, voire plus, en fonction de l'entretien que vous apporterez à votre chevelure. Contrairement au lissage brésilien, cette méthode renforce les cheveux sans altérer leur texture naturelle.",
+    "important_points": [
+      "Gain de temps de coiffage considérable",
+      "Épis et mèches rebelles domptés",
+      "Look naturel et éclatant au quotidien",
+      "Souplesse, éclat et brillance",
+      "Ne graisse pas les racines",
+      "Lisse et soigne le cheveu fatigué",
+      "Durée : 4 à 6 mois, voire plus selon l'entretien"
+    ],
+    "cta_suggestion": "Transformez votre routine capillaire avec le lissage enzymothérapie",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "service_lissage_types_cheveux_001",
+    "category": "services",
+    "service_type": "lissage_enzymotherapie",
+    "intent": "diagnostic",
+    "title": "Le lissage enzymothérapie convient à tous types de cheveux",
+    "keywords": ["types de cheveux", "frisés", "ondulés", "crépus", "secs", "raides", "poreux", "rebelles", "ethno-capillaire"],
+    "content": "Le lissage par enzymothérapie est une technique universelle qui convient à tous types de cheveux, quelque soit votre profil ethno-capillaire. Que vous ayez des cheveux caucasiens, asiatiques ou africains, cette méthode s'adapte parfaitement. Elle est particulièrement efficace pour les cheveux frisés, ondulés, secs, raides, épais, crépus, poreux ou rebelles. Les cheveux indisciplinés ne feront plus la loi après ce traitement. La technique utilise des particules naturelles qui lissent et soignent le cheveu fatigué, apportant souplesse, éclat et brillance sans altérer la texture naturelle. C'est une solution idéale pour tous ceux qui souhaitent dompter leurs cheveux rebelles tout en préservant leur santé.",
+    "important_points": [
+      "Convient à tous profils ethno-capillaires (Caucasien, Asiatique, Africain)",
+      "Efficace pour : frisés, ondulés, secs, raides, épais, crépus, poreux, rebelles",
+      "Dompte les cheveux indisciplinés",
+      "Préserve la santé et la texture naturelle",
+      "Solution universelle et adaptative"
+    ],
+    "cta_suggestion": "Consultez notre experte pour déterminer si le lissage enzymothérapie vous convient",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

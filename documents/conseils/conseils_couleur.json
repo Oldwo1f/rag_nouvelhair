@@ -1,0 +1,41 @@
+[
+  {
+    "id": "conseil_couleur_carnation_001",
+    "category": "conseils",
+    "intent": "diagnostic",
+    "title": "Choisir sa couleur selon sa carnation - Guide personnalisé",
+    "keywords": ["couleur", "carnation", "teint", "peau", "conseil", "diagnostic", "personnalisé"],
+    "content": "Le choix de la couleur de coloration végétale doit être adapté à votre carnation pour un résultat harmonieux et flatteur. Pour les peaux claires rosées, nous recommandons des tons froids comme le blond cendré, le brun glacé ou le cuivre doux. Pour les teints dorés et hâlés, les reflets chauds sont parfaits : miel, caramel, châtain doré. Pour les peaux mates et métissées, les nuances profondes subliment : chocolat, auburn, noir profond. Une teinte réussie sublime le teint et révèle la personnalité. Lors de votre consultation au salon, notre experte analysera votre carnation pour vous proposer la couleur idéale.",
+    "important_points": [
+      "Peaux claires rosées → tons froids (blond cendré, brun glacé, cuivre doux)",
+      "Teints dorés/hâlés → reflets chauds (miel, caramel, châtain doré)",
+      "Peaux mates/métissées → nuances profondes (chocolat, auburn, noir profond)",
+      "Une teinte réussie sublime le teint",
+      "Consultation au salon pour analyse personnalisée"
+    ],
+    "cta_suggestion": "Consultez notre experte pour déterminer la couleur idéale selon votre carnation",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "conseil_couleur_tahiti_001",
+    "category": "conseils",
+    "intent": "diagnostic",
+    "title": "Conseils couleur adaptés au contexte tahitien",
+    "keywords": ["Tahiti", "Polynésie", "carnation", "climat", "soleil", "adaptation", "contexte"],
+    "content": "À Tahiti, le contexte climatique et la diversité des carnations nécessitent une approche personnalisée. Le soleil intense peut influencer l'évolution de la couleur, c'est pourquoi nous recommandons des teintes qui résistent bien à l'exposition solaire. Pour les carnations polynésiennes variées (métissées, dorées, mates), les nuances chaudes et profondes de la palette végétale sont particulièrement flatteuses : châtain doré, cuivré, acajou, ambré, chocolat. Ces teintes s'harmonisent parfaitement avec les teints hâlés et apportent de la luminosité. Notre experte adapte ses recommandations à votre carnation spécifique et au contexte tahitien.",
+    "important_points": [
+      "Adaptation au climat tahitien et au soleil intense",
+      "Nuances chaudes et profondes recommandées",
+      "Teintes adaptées aux carnations polynésiennes",
+      "Résistance à l'exposition solaire",
+      "Harmonie avec les teints hâlés",
+      "Recommandations personnalisées selon votre carnation"
+    ],
+    "cta_suggestion": "Découvrez les couleurs qui vous mettent en valeur dans le contexte tahitien",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

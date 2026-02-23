@@ -1,0 +1,66 @@
+[
+  {
+    "id": "service_coloration_vegetale_001",
+    "category": "services",
+    "service_type": "coloration_vegetale",
+    "intent": "information",
+    "title": "Coloration végétale 100% naturelle - L'Envolée des Couleurs",
+    "keywords": ["coloration végétale", "100% naturel", "plantes tinctoriales", "L'Envolée des Couleurs", "cheveux blancs", "reflets", "durée"],
+    "content": "La coloration végétale L'Envolée des Couleurs est une technique 100% naturelle utilisant exclusivement des plantes tinctoriales finement broyées (indigo, camomille, brou de noix, garance) mélangées à l'eau chaude. Contrairement à la coloration chimique, elle n'ouvre pas la fibre capillaire et la gaine plutôt que de l'agresser. Les résultats sont visibles après quelques heures à 2 jours selon l'oxydation naturelle. La durée de la prestation varie : 1h45 pour des reflets (blond, cuivré, acajou) et 2h45 pour une couverture complète des cheveux blancs. Les cheveux sont brillants, gainants, volumineux, avec moins d'effet racine. La coloration dure 4 à 6 mois selon l'entretien.",
+    "important_points": [
+      "Durée : 1h45 pour reflets, 2h45 pour couverture cheveux blancs",
+      "Résultat visible après quelques heures à 2 jours",
+      "Composition : plantes tinctoriales (indigo, camomille, brou de noix, garance)",
+      "Cheveux brillants, gainants, volumineux",
+      "Durée : 4 à 6 mois selon l'entretien",
+      "Impossible d'éclaircir le cheveu après application"
+    ],
+    "cta_suggestion": "Prenez rendez-vous pour une coloration végétale personnalisée",
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "service_coloration_palette_001",
+    "category": "services",
+    "service_type": "coloration_vegetale",
+    "intent": "information",
+    "title": "Palette de couleurs disponibles en coloration végétale",
+    "keywords": ["palette", "couleurs", "nuances", "blond", "brun", "châtain", "cuivré", "roux", "noir", "17 nuances"],
+    "content": "L'Envolée des Couleurs propose 17 nuances et 3 bases, permettant d'obtenir une large gamme de couleurs naturelles. La palette comprend : blond clair, blond vénitien, blond miel, châtain, châtain doré, cuivré, acajou, ambré, roux, marron, brun, noir. Les effets possibles incluent mèches, transparences, contrastes, couvrance totale et luminosité. Il est important de noter que les teintes froides (violet, rose, rouge) ne sont pas possibles en coloration 100% végétale, et qu'il est impossible d'éclaircir le cheveu après application. Les cheveux blancs offrent le meilleur résultat possible avec une couverture totale.",
+    "important_points": [
+      "17 nuances et 3 bases disponibles",
+      "Palette : blond clair au noir, incluant miel, châtain, cuivré, acajou, ambré",
+      "Effets : mèches, transparences, contrastes, couvrance totale",
+      "Pas de teintes froides (violet, rose, rouge)",
+      "Impossible d'éclaircir après application",
+      "Cheveux blancs = meilleur résultat"
+    ],
+    "cta_suggestion": "Consultez notre experte pour choisir la couleur idéale selon votre carnation",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "service_coloration_benefices_001",
+    "category": "services",
+    "service_type": "coloration_vegetale",
+    "intent": "reassurance",
+    "title": "Bénéfices de la coloration végétale pour vos cheveux",
+    "keywords": ["bénéfices", "avantages", "santé", "brillance", "volume", "respect", "fibre capillaire"],
+    "content": "La coloration végétale offre de nombreux bénéfices pour la santé et l'apparence de vos cheveux. Elle respecte parfaitement la fibre capillaire en la gainant sans l'agresser, contrairement aux colorations chimiques. Les cheveux sont plus brillants, plus volumineux, avec une texture améliorée. L'absence de produits chimiques (pas de PPD, paraben, résorcinol, ammoniaque) garantit une sécurité totale pour votre santé et celle de votre cuir chevelu. La coloration végétale est également respectueuse de l'environnement et des animaux (cruelty-free). Les résultats sont naturels avec des reflets magnifiques, et la couverture des cheveux blancs est totale. De plus, l'effet racine est moins visible qu'avec les colorations chimiques.",
+    "important_points": [
+      "Respecte la fibre capillaire (gaine sans agression)",
+      "Cheveux plus brillants, volumineux, texture améliorée",
+      "100% sûr : sans PPD, paraben, résorcinol, ammoniaque",
+      "Respectueux de l'environnement et des animaux",
+      "Reflets naturels magnifiques",
+      "Couverture totale des cheveux blancs",
+      "Moins d'effet racine"
+    ],
+    "cta_suggestion": "Offrez à vos cheveux le meilleur avec notre coloration végétale",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  }
+]

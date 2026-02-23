@@ -1,0 +1,128 @@
+{
+  "version": "1.0.0",
+  "description": "Taxonomie officielle pour le système RAG du salon Nouvel'Hair",
+  "categories": [
+    {
+      "id": "salon_info",
+      "name": "Informations Salon",
+      "description": "Informations pratiques du salon (horaires, localisation, contact, prise RDV)"
+    },
+    {
+      "id": "brand_info",
+      "name": "Informations Marques",
+      "description": "Informations sur les marques partenaires (L'Envolée des Couleurs, Belma KosmetiK)"
+    },
+    {
+      "id": "services",
+      "name": "Services",
+      "description": "Détails des prestations proposées par le salon"
+    },
+    {
+      "id": "faq",
+      "name": "Questions Fréquentes",
+      "description": "Questions fréquentes et réponses structurées"
+    },
+    {
+      "id": "objections",
+      "name": "Objections",
+      "description": "Gestion des objections et préoccupations clients"
+    },
+    {
+      "id": "produits",
+      "name": "Produits",
+      "description": "Détails sur les produits utilisés et vendus"
+    },
+    {
+      "id": "process",
+      "name": "Processus",
+      "description": "Processus et étapes des traitements"
+    },
+    {
+      "id": "conseils",
+      "name": "Conseils",
+      "description": "Conseils personnalisés (couleur selon carnation, entretien, etc.)"
+    }
+  ],
+  "service_types": [
+    {
+      "id": "coloration_vegetale",
+      "name": "Coloration Végétale",
+      "description": "Coloration 100% végétale L'Envolée des Couleurs",
+      "category": "services"
+    },
+    {
+      "id": "lissage_enzymotherapie",
+      "name": "Lissage Enzymothérapie",
+      "description": "Lissage par enzymothérapie Belma KosmetiK",
+      "category": "services"
+    },
+    {
+      "id": "lissage_brasilien",
+      "name": "Lissage Brésilien",
+      "description": "Lissage brésilien (si proposé)",
+      "category": "services"
+    },
+    {
+      "id": "soins_naturels",
+      "name": "Soins Naturels",
+      "description": "Soins capillaires naturels",
+      "category": "services"
+    },
+    {
+      "id": "coupe_cheveux",
+      "name": "Coupe de Cheveux",
+      "description": "Coupe et coiffage",
+      "category": "services"
+    },
+    {
+      "id": "detox_cheveu",
+      "name": "Détoxification Cheveu",
+      "description": "Procédé de détoxification/dépollution",
+      "category": "services"
+    },
+    {
+      "id": "preparation",
+      "name": "Préparation",
+      "description": "Préparation avant traitement",
+      "category": "process"
+    },
+    {
+      "id": "entretien",
+      "name": "Entretien",
+      "description": "Conseils d'entretien post-traitement",
+      "category": "conseils"
+    }
+  ],
+  "intents": [
+    {
+      "id": "information",
+      "name": "Information",
+      "description": "Fournir des informations factuelles sur les services, produits ou processus"
+    },
+    {
+      "id": "reassurance",
+      "name": "Réassurance",
+      "description": "Rassurer le client sur ses préoccupations ou doutes"
+    },
+    {
+      "id": "conversion",
+      "name": "Conversion",
+      "description": "Encourager la prise de rendez-vous ou l'achat de services"
+    },
+    {
+      "id": "objection_handling",
+      "name": "Gestion d'Objection",
+      "description": "Gérer les objections spécifiques du client"
+    },
+    {
+      "id": "education",
+      "name": "Éducation",
+      "description": "Éduquer le client sur les techniques, produits ou soins"
+    },
+    {
+      "id": "diagnostic",
+      "name": "Diagnostic",
+      "description": "Aider au diagnostic (couleur selon carnation, type de cheveu, traitement adapté)"
+    }
+  ]
+}

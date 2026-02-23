@@ -1,0 +1,65 @@
+[
+  {
+    "id": "process_coloration_etapes_001",
+    "category": "process",
+    "service_type": "coloration_vegetale",
+    "intent": "education",
+    "title": "Processus de coloration végétale - Étapes détaillées",
+    "keywords": ["processus", "étapes", "coloration végétale", "déroulement", "procédure", "technique"],
+    "content": "Le processus de coloration végétale se déroule en plusieurs étapes. D'abord, une consultation personnalisée permet d'analyser votre type de cheveu, votre carnation et vos attentes pour déterminer la couleur idéale. Si nécessaire, un procédé de détoxification peut être effectué pour éliminer les résidus chimiques. Ensuite, les plantes tinctoriales sont préparées et mélangées à l'eau chaude selon la formule adaptée. L'application se fait mèche par mèche ou sur l'ensemble de la chevelure selon le résultat souhaité. Le temps de pose varie : 1h45 pour des reflets, 2h45 pour une couverture complète des cheveux blancs. Après le rinçage, le résultat final apparaît progressivement sur quelques heures à 2 jours grâce à l'oxydation naturelle des plantes.",
+    "important_points": [
+      "Consultation personnalisée en premier",
+      "Détoxification si nécessaire (résidus chimiques)",
+      "Préparation des plantes tinctoriales avec eau chaude",
+      "Application mèche par mèche ou globale",
+      "Temps de pose : 1h45 (reflets) à 2h45 (couverture complète)",
+      "Résultat final visible après quelques heures à 2 jours (oxydation)"
+    ],
+    "cta_suggestion": "Réservez votre coloration végétale et découvrez le processus en détail",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "process_coloration_preparation_001",
+    "category": "process",
+    "service_type": "preparation",
+    "intent": "education",
+    "title": "Préparation avant coloration végétale - Cure d'argile et détoxification",
+    "keywords": ["préparation", "cure argile", "détoxification", "avant", "conseil", "soin"],
+    "content": "La préparation avant une coloration végétale est essentielle pour un résultat optimal. Nous recommandons une cure d'argile quelques semaines avant le traitement pour nettoyer en profondeur le cuir chevelu et les cheveux. Si vous avez eu des colorations chimiques précédentes, un procédé de détoxification (forfait 4 séances disponible à partir de 10800 XPF pour cheveux mi-longs) peut être nécessaire pour éliminer les résidus chimiques, silicones et PEG. Évitez les shampoings agressifs et privilégiez des produits naturels dans les semaines précédant votre rendez-vous. Cette préparation garantit une meilleure absorption des pigments végétaux et un résultat plus durable.",
+    "important_points": [
+      "Cure d'argile recommandée quelques semaines avant",
+      "Détoxification si colorations chimiques précédentes",
+      "Forfait 4 séances dépollution : à partir de 10800 XPF",
+      "Éviter shampoings agressifs",
+      "Privilégier produits naturels",
+      "Garantit meilleure absorption et résultat durable"
+    ],
+    "cta_suggestion": "Planifiez votre préparation avec une cure d'argile ou un forfait dépollution",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "process_coloration_oxydation_001",
+    "category": "process",
+    "service_type": "coloration_vegetale",
+    "intent": "information",
+    "title": "Oxydation naturelle de la coloration végétale - Comprendre le processus",
+    "keywords": ["oxydation", "naturelle", "processus", "résultat", "temps", "évolution"],
+    "content": "L'oxydation naturelle est un processus unique à la coloration végétale. Après l'application et le rinçage, les plantes tinctoriales continuent de s'oxyder naturellement au contact de l'air. C'est pourquoi le résultat final n'est pas immédiatement visible après le rinçage, mais apparaît progressivement sur quelques heures à 2 jours. Cette oxydation naturelle fait partie intégrante du processus et ne doit pas être confondue avec un problème. La couleur s'intensifie et se stabilise progressivement, offrant un résultat naturel et durable. C'est un processus normal et attendu avec les colorations végétales.",
+    "important_points": [
+      "Oxydation naturelle au contact de l'air",
+      "Résultat final visible après quelques heures à 2 jours",
+      "Processus normal et attendu",
+      "Couleur s'intensifie progressivement",
+      "Résultat naturel et durable",
+      "Ne pas confondre avec un problème"
+    ],
+    "cta_suggestion": "Découvrez la beauté de l'oxydation naturelle avec une coloration végétale",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]

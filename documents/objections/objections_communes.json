@@ -1,0 +1,120 @@
+[
+  {
+    "id": "objection_prix_001",
+    "category": "objections",
+    "intent": "objection_handling",
+    "title": "Objection : Le prix de la coloration végétale est trop élevé",
+    "keywords": ["prix", "coût", "cher", "tarif", "investissement", "valeur"],
+    "content": "Je comprends que le prix peut être une préoccupation. La coloration végétale est effectivement un investissement, mais c'est un investissement dans la santé de vos cheveux et dans votre bien-être. Contrairement aux colorations chimiques qui peuvent abîmer vos cheveux à long terme, la coloration végétale les protège et les renforce. Les résultats durent 4 à 6 mois, ce qui représente un excellent rapport qualité-prix sur la durée. De plus, vous investissez dans des produits 100% naturels, respectueux de votre santé, de l'environnement et des animaux. C'est un choix éthique et durable qui prend soin de vous et de la planète.",
+    "important_points": [
+      "Investissement dans la santé de vos cheveux",
+      "Protège et renforce au lieu d'abîmer",
+      "Durée : 4 à 6 mois (excellent rapport qualité-prix)",
+      "100% naturel, éthique et durable",
+      "Respectueux de votre santé et de l'environnement"
+    ],
+    "cta_suggestion": "Investissez dans votre beauté et votre santé avec une coloration végétale",
+    "priority": 9,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "objection_duree_001",
+    "category": "objections",
+    "intent": "objection_handling",
+    "title": "Objection : La coloration végétale prend trop de temps",
+    "keywords": ["durée", "temps", "long", "rapide", "efficacité", "patience"],
+    "content": "Je comprends que le temps peut être une préoccupation. Il est vrai que la coloration végétale nécessite un peu plus de temps que les colorations chimiques (1h45 à 2h45 selon le résultat), mais c'est le temps nécessaire pour un traitement de qualité qui respecte vos cheveux. De plus, le résultat final apparaît progressivement sur quelques heures à 2 jours, ce qui est normal avec l'oxydation naturelle. Ce temps supplémentaire est un investissement dans la santé de vos cheveux et dans un résultat durable et naturel. Pensez à ce temps comme un moment de détente et de soin pour vous-même.",
+    "important_points": [
+      "Temps nécessaire pour un traitement de qualité",
+      "Respecte vos cheveux (pas d'agression)",
+      "Résultat durable et naturel",
+      "Moment de détente et de soin",
+      "Investissement dans la santé capillaire"
+    ],
+    "cta_suggestion": "Prenez le temps de prendre soin de vous avec une coloration végétale",
+    "priority": 8,
+    "confidence_weight": 0.85,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "objection_resultat_001",
+    "category": "objections",
+    "intent": "reassurance",
+    "title": "Objection : Les résultats de la coloration végétale sont-ils vraiment efficaces ?",
+    "keywords": ["résultat", "efficacité", "qualité", "performance", "satisfaction", "doute"],
+    "content": "Absolument ! La coloration végétale L'Envolée des Couleurs est 100% efficace et offre des résultats magnifiques. Elle couvre parfaitement les cheveux blancs (c'est même son atout majeur), apporte brillance, volume et texture améliorée. Les reflets sont naturels et subliment votre couleur. Contrairement aux idées reçues, les résultats sont durables (4 à 6 mois) et souvent plus beaux que les colorations chimiques car ils respectent la santé de vos cheveux. De nombreux clients sont surpris par la qualité et la beauté des résultats obtenus avec la coloration végétale.",
+    "important_points": [
+      "100% efficace et résultats magnifiques",
+      "Couverture parfaite des cheveux blancs",
+      "Brillance, volume et texture améliorée",
+      "Reflets naturels et sublimes",
+      "Résultats durables (4 à 6 mois)",
+      "Souvent plus beaux que les colorations chimiques"
+    ],
+    "cta_suggestion": "Découvrez par vous-même l'efficacité de la coloration végétale",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "objection_naturel_001",
+    "category": "objections",
+    "intent": "reassurance",
+    "title": "Objection : Les produits naturels sont-ils vraiment sûrs ?",
+    "keywords": ["naturel", "sûr", "sécurité", "santé", "risque", "chimique"],
+    "content": "Oui, les produits naturels de L'Envolée des Couleurs sont totalement sûrs. Ils sont élaborés uniquement à partir de plantes tinctoriales et médicinales, sans aucun composant chimique (pas de PPD, paraben, résorcinol, ammoniaque). Ces produits sont testés et certifiés, respectant les normes les plus strictes. Contrairement aux colorations chimiques qui peuvent provoquer des allergies, irritations ou abîmer les cheveux, la coloration végétale est douce et respectueuse. Elle est même recommandée pour les personnes ayant des sensibilités ou des allergies aux produits chimiques. C'est un choix sûr et sain pour vous et vos cheveux.",
+    "important_points": [
+      "100% naturel, sans produits chimiques",
+      "Sans PPD, paraben, résorcinol, ammoniaque",
+      "Testé et certifié selon les normes strictes",
+      "Douce et respectueuse, pas d'allergies",
+      "Recommandée pour les personnes sensibles",
+      "Choix sûr et sain"
+    ],
+    "cta_suggestion": "Choisissez la sécurité avec nos produits 100% naturels",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "objection_limitation_001",
+    "category": "objections",
+    "intent": "objection_handling",
+    "title": "Objection : Les limitations de la coloration végétale (pas d'éclaircissement, pas de teintes froides)",
+    "keywords": ["limitation", "éclaircir", "teintes froides", "impossible", "restriction"],
+    "content": "Vous avez raison, la coloration végétale a certaines limitations : elle ne peut pas éclaircir et ne permet pas les teintes froides (violet, rose, rouge). Cependant, ces limitations sont compensées par de nombreux avantages : elle couvre parfaitement les cheveux blancs, offre une palette riche de teintes chaudes et naturelles (blond, châtain, cuivré, acajou, ambré, roux, marron, brun, noir), respecte la santé de vos cheveux, et offre des résultats durables et magnifiques. Si vous recherchez absolument une teinte froide ou un éclaircissement, la coloration végétale ne sera pas adaptée, mais pour la plupart des besoins, elle offre des résultats exceptionnels.",
+    "important_points": [
+      "Limitations : pas d'éclaircissement, pas de teintes froides",
+      "Avantages : couverture cheveux blancs, palette riche, santé des cheveux",
+      "Teintes chaudes et naturelles disponibles",
+      "Résultats durables et magnifiques",
+      "Adaptée à la plupart des besoins",
+      "Transparence importante sur les limitations"
+    ],
+    "cta_suggestion": "Découvrez si la coloration végétale correspond à vos attentes lors d'une consultation",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "objection_lissage_securite_001",
+    "category": "objections",
+    "intent": "reassurance",
+    "title": "Objection : Le lissage est-il sûr pour mes cheveux ?",
+    "keywords": ["lissage", "sécurité", "santé", "abîmer", "risque", "sûr"],
+    "content": "Oui, le lissage par enzymothérapie est totalement sûr pour vos cheveux. Contrairement aux lissages traditionnels au formol qui peuvent abîmer la structure du cheveu, l'enzymothérapie ne modifie pas la structure interne du cheveu. Elle utilise des tanins naturels et des enzymes qui renforcent et soignent le cheveu fatigué, apportant souplesse, éclat et brillance. Le produit ne peut pas provoquer d'effets nuisibles indésirables aux cheveux ou au cuir chevelu. C'est une méthode douce et respectueuse qui préserve la santé de vos cheveux tout en offrant des résultats durables.",
+    "important_points": [
+      "Totalement sûr, ne modifie pas la structure interne",
+      "Renforce et soigne le cheveu fatigué",
+      "Aucun effet nuisible sur les cheveux ou le cuir chevelu",
+      "Méthode douce et respectueuse",
+      "Préserve la santé des cheveux",
+      "Résultats durables"
+    ],
+    "cta_suggestion": "Offrez à vos cheveux un lissage sûr et naturel",
+    "priority": 9,
+    "confidence_weight": 0.95,
+    "last_update": "2025-01-15"
+  }
+]

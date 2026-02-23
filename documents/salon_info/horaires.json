@@ -1,0 +1,37 @@
+[
+  {
+    "id": "salon_info_horaires_001",
+    "category": "salon_info",
+    "intent": "information",
+    "title": "Horaires d'ouverture du salon Nouvel'Hair",
+    "keywords": ["horaires", "ouverture", "fermé", "disponibilité", "rendez-vous", "Tahiti"],
+    "content": "Le salon Nouvel'Hair est ouvert selon les horaires suivants : Mardi et vendredi de 8h à 18h, jeudi de 8h à 19h, et samedi de 8h à 16h. Le salon est fermé le dimanche, lundi et mercredi. Pour prendre rendez-vous, contactez le salon pendant les heures d'ouverture ou utilisez notre système de réservation en ligne.",
+    "important_points": [
+      "Mardi et vendredi : 8h - 18h",
+      "Jeudi : 8h - 19h",
+      "Samedi : 8h - 16h",
+      "Dimanche, lundi et mercredi : FERMÉ"
+    ],
+    "cta_suggestion": "Prenez rendez-vous dès maintenant pour profiter de nos services",
+    "priority": 10,
+    "confidence_weight": 1.0,
+    "last_update": "2025-01-15"
+  },
+  {
+    "id": "salon_info_localisation_001",
+    "category": "salon_info",
+    "intent": "information",
+    "title": "Localisation du salon Nouvel'Hair à Tahiti",
+    "keywords": ["localisation", "adresse", "Tahiti", "Polynésie", "itinéraire", "accès"],
+    "content": "Le salon Nouvel'Hair est situé à Tahiti, en Polynésie Française. Nous sommes facilement accessibles et proposons des services de coiffure haut de gamme spécialisés en coloration végétale et lissage naturel. Pour connaître notre adresse exacte et les moyens d'accès, contactez-nous directement.",
+    "important_points": [
+      "Situé à Tahiti, Polynésie Française",
+      "Facilement accessible",
+      "Contactez-nous pour l'adresse exacte"
+    ],
+    "cta_suggestion": "Contactez-nous pour obtenir notre adresse et planifier votre visite",
+    "priority": 8,
+    "confidence_weight": 0.9,
+    "last_update": "2025-01-15"
+  }
+]
